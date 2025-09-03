@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S1",
+    "name": "TechStore Colombia",
+    "rating": 4.8,
+    "location": "Bogotá"
+  },
+  {
+    "id": "S2",
+    "name": "ElectroHogar",
+    "rating": 4.5,
+    "location": "Medellín"
+  },
+  {
+    "id": "S3",
+    "name": "GamerZone",
+    "rating": 4.7,
+    "location": "Cali"
+  },
+  {
+    "id": "S4",
+    "name": "DigitalWorld",
+    "rating": 4.6,
+    "location": "Barranquilla"
+  },
+  {
+    "id": "S5",
+    "name": "TodoTecnología",
+    "rating": 4.3,
+    "location": "Bucaramanga"
+  },
+  {
+    "id": "S6",
+    "name": "SmartShop",
+    "rating": 4.9,
+    "location": "Bogotá"
+  },
+  {
+    "id": "S7",
+    "name": "HogarDigital",
+    "rating": 4.4,
+    "location": "Cartagena"
+  },
+  {
+    "id": "S8",
+    "name": "MegaElectrónicos",
+    "rating": 4.2,
+    "location": "Cúcuta"
+  },
+  {
+    "id": "S9",
+    "name": "AndesTech",
+    "rating": 4.7,
+    "location": "Pereira"
+  },
+  {
+    "id": "S10",
+    "name": "NextGen Store",
+    "rating": 4.6,
+    "location": "Manizales"
+  }
+]

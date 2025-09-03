@@ -1,0 +1,142 @@
+[
+  {
+    "id": "R1",
+    "product_id": "MLA1001",
+    "user": "Carlos",
+    "rating": 5,
+    "comment": "Excelente iPhone, la batería dura todo el día."
+  },
+  {
+    "id": "R2",
+    "product_id": "MLA1001",
+    "user": "Laura",
+    "rating": 4,
+    "comment": "Muy bueno, aunque un poco caro."
+  },
+  {
+    "id": "R3",
+    "product_id": "MLA1002",
+    "user": "Andrés",
+    "rating": 5,
+    "comment": "El Galaxy S22 es rapidísimo y la cámara es increíble."
+  },
+  {
+    "id": "R4",
+    "product_id": "MLA1002",
+    "user": "Valentina",
+    "rating": 4,
+    "comment": "Muy buen teléfono, aunque esperaba más batería."
+  },
+  {
+    "id": "R5",
+    "product_id": "MLA1003",
+    "user": "Juan",
+    "rating": 5,
+    "comment": "La Dell XPS 13 es potente y ligera, ideal para trabajo."
+  },
+  {
+    "id": "R6",
+    "product_id": "MLA1003",
+    "user": "Camila",
+    "rating": 4,
+    "comment": "Pantalla hermosa, pero se calienta un poco."
+  },
+  {
+    "id": "R7",
+    "product_id": "MLA1004",
+    "user": "Santiago",
+    "rating": 5,
+    "comment": "Los mejores audífonos con cancelación de ruido."
+  },
+  {
+    "id": "R8",
+    "product_id": "MLA1004",
+    "user": "Diana",
+    "rating": 4,
+    "comment": "Muy cómodos, aunque el precio es alto."
+  },
+  {
+    "id": "R9",
+    "product_id": "MLA1005",
+    "user": "Felipe",
+    "rating": 5,
+    "comment": "El Apple Watch me ayuda a mantenerme activo."
+  },
+  {
+    "id": "R10",
+    "product_id": "MLA1005",
+    "user": "Ana",
+    "rating": 4,
+    "comment": "Muy bueno, aunque esperaba más batería."
+  },
+  {
+    "id": "R11",
+    "product_id": "MLA1006",
+    "user": "Pedro",
+    "rating": 5,
+    "comment": "El Kindle es perfecto para leer en cualquier lugar."
+  },
+  {
+    "id": "R12",
+    "product_id": "MLA1006",
+    "user": "Mariana",
+    "rating": 4,
+    "comment": "Pantalla excelente, pero algo lento a veces."
+  },
+  {
+    "id": "R13",
+    "product_id": "MLA1007",
+    "user": "Diego",
+    "rating": 5,
+    "comment": "La mejor TV OLED que he tenido, imagen espectacular."
+  },
+  {
+    "id": "R14",
+    "product_id": "MLA1007",
+    "user": "Paula",
+    "rating": 4,
+    "comment": "Muy buena calidad, pero algo complicada de configurar."
+  },
+  {
+    "id": "R15",
+    "product_id": "MLA1008",
+    "user": "Mateo",
+    "rating": 5,
+    "comment": "La PS5 es increíble, juegos súper fluidos."
+  },
+  {
+    "id": "R16",
+    "product_id": "MLA1008",
+    "user": "Sofía",
+    "rating": 4,
+    "comment": "Genial, aunque aún faltan más juegos exclusivos."
+  },
+  {
+    "id": "R17",
+    "product_id": "MLA1009",
+    "user": "Nicolás",
+    "rating": 5,
+    "comment": "La Xbox Series X es muy potente y rápida."
+  },
+  {
+    "id": "R18",
+    "product_id": "MLA1009",
+    "user": "Isabella",
+    "rating": 4,
+    "comment": "Gran consola, aunque algo grande."
+  },
+  {
+    "id": "R19",
+    "product_id": "MLA1010",
+    "user": "Esteban",
+    "rating": 5,
+    "comment": "El mejor mouse para productividad."
+  },
+  {
+    "id": "R20",
+    "product_id": "MLA1010",
+    "user": "Juliana",
+    "rating": 4,
+    "comment": "Muy cómodo, aunque caro para ser un mouse."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P1",
+    "shipping_method": "standard",
+    "cost": 10000,
+    "estimated_days": 5,
+    "free_shipping": false
+  },
+  {
+    "id": "P2",
+    "shipping_method": "express",
+    "cost": 0,
+    "estimated_days": 2,
+    "free_shipping": true
+  },
+  {
+    "id": "P3",
+    "shipping_method": "pickup",
+    "cost": 0,
+    "estimated_days": 0,
+    "free_shipping": true
+  },
+  {
+    "id": "P4",
+    "shipping_method": "standard",
+    "cost": 12000,
+    "estimated_days": 6,
+    "free_shipping": false
+  },
+  {
+    "id": "P5",
+    "shipping_method": "express",
+    "cost": 8000,
+    "estimated_days": 3,
+    "free_shipping": false
+  },
+  {
+    "id": "P6",
+    "shipping_method": "standard",
+    "cost": 0,
+    "estimated_days": 5,
+    "free_shipping": true
+  },
+  {
+    "id": "P7",
+    "shipping_method": "pickup",
+    "cost": 0,
+    "estimated_days": 0,
+    "free_shipping": true
+  },
+  {
+    "id": "P8",
+    "shipping_method": "express",
+    "cost": 15000,
+    "estimated_days": 2,
+    "free_shipping": false
+  },
+  {
+    "id": "P9",
+    "shipping_method": "standard",
+    "cost": 5000,
+    "estimated_days": 4,
+    "free_shipping": false
+  },
+  {
+    "id": "P10",
+    "shipping_method": "express",
+    "cost": 0,
+    "estimated_days": 1,
+    "free_shipping": true
+  }
+]

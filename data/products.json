@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MLA1001",
+    "title": "iPhone 13 Pro Max",
+    "price": 1200,
+    "currency": "USD",
+    "available_quantity": 5,
+    "category_id": "C1",
+    "seller_id": "S1",
+    "shipping_id": "P1"
+  },
+  {
+    "id": "MLA1002",
+    "title": "Samsung Galaxy S22",
+    "price": 950,
+    "currency": "USD",
+    "available_quantity": 10,
+    "category_id": "C1",
+    "seller_id": "S2",
+    "shipping_id": "P2"
+  },
+  {
+    "id": "MLA1003",
+    "title": "Laptop Dell XPS 13",
+    "price": 1500,
+    "currency": "USD",
+    "available_quantity": 3,
+    "category_id": "C2",
+    "seller_id": "S1",
+    "shipping_id": "P3"
+  },
+  {
+    "id": "MLA1004",
+    "title": "Sony WH-1000XM5 Headphones",
+    "price": 400,
+    "currency": "USD",
+    "available_quantity": 15,
+    "category_id": "C3",
+    "seller_id": "S3",
+    "shipping_id": "P1"
+  },
+  {
+    "id": "MLA1005",
+    "title": "Apple Watch Series 8",
+    "price": 500,
+    "currency": "USD",
+    "available_quantity": 20,
+    "category_id": "C4",
+    "seller_id": "S2",
+    "shipping_id": "P2"
+  },
+  {
+    "id": "MLA1006",
+    "title": "Kindle Paperwhite 11th Gen",
+    "price": 180,
+    "currency": "USD",
+    "available_quantity": 25,
+    "category_id": "C5",
+    "seller_id": "S4",
+    "shipping_id": "P3"
+  },
+  {
+    "id": "MLA1007",
+    "title": "Smart TV LG OLED 55\"",
+    "price": 1100,
+    "currency": "USD",
+    "available_quantity": 7,
+    "category_id": "C6",
+    "seller_id": "S5",
+    "shipping_id": "P1"
+  },
+  {
+    "id": "MLA1008",
+    "title": "PlayStation 5 Digital Edition",
+    "price": 600,
+    "currency": "USD",
+    "available_quantity": 12,
+    "category_id": "C7",
+    "seller_id": "S6",
+    "shipping_id": "P2"
+  },
+  {
+    "id": "MLA1009",
+    "title": "Microsoft Xbox Series X",
+    "price": 580,
+    "currency": "USD",
+    "available_quantity": 8,
+    "category_id": "C7",
+    "seller_id": "S7",
+    "shipping_id": "P2"
+  },
+  {
+    "id": "MLA1010",
+    "title": "Logitech MX Master 3 Mouse",
+    "price": 120,
+    "currency": "USD",
+    "available_quantity": 30,
+    "category_id": "C8",
+    "seller_id": "S8",
+    "shipping_id": "P1"
+  }
+]

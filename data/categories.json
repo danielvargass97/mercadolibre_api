@@ -1,0 +1,42 @@
+[
+  {
+    "id": "C1",
+    "name": "Smartphones",
+    "parent_id": null
+  },
+  {
+    "id": "C2",
+    "name": "Laptops",
+    "parent_id": null
+  },
+  {
+    "id": "C3",
+    "name": "Audio",
+    "parent_id": null
+  },
+  {
+    "id": "C4",
+    "name": "Wearables",
+    "parent_id": null
+  },
+  {
+    "id": "C5",
+    "name": "E-Readers",
+    "parent_id": null
+  },
+  {
+    "id": "C6",
+    "name": "TVs",
+    "parent_id": null
+  },
+  {
+    "id": "C7",
+    "name": "Consoles",
+    "parent_id": null
+  },
+  {
+    "id": "C8",
+    "name": "Accessories",
+    "parent_id": null
+  }
+]
