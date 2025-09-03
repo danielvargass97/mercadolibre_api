@@ -49,7 +49,7 @@ La arquitectura está organizada en capas:
 
 1. Clonar el repositorio:
 ```bash
-git clone <repo-url>
+git clone <https://github.com/danielvargass97/mercadolibre_api>
 cd mercadolibre_api
 ```
 2. Crear y activar el entorno virtual:

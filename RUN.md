@@ -14,7 +14,7 @@ Antes de correr la aplicación, asegúrate de tener:
 
 ## Clonar o preparar el proyecto
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone <https://github.com/danielvargass97/mercadolibre_api>
 cd mercadolibre_api
 ```
 
